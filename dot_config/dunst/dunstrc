@@ -1,0 +1,42 @@
+# See dunst(5) for all configuration options
+
+[global]
+    width = (300, 600)
+    height = (0, 300)
+    origin = top-center
+    offset = (10, 10)
+    progress_bar_min_width = 300
+    progress_bar_max_width = 600
+    frame_color = "#eb5e28"
+    font = CodeNewRoman Nerd Font 10
+    enable_posix_regex = true
+    enable_recursive_icon_lookup = true
+    icon_theme = "Papirus-Dark,Adwaita"
+    dmenu = /usr/bin/rofi -dmenu -p dunst:
+    corner_radius = 3
+    mouse_left_click = open_url,do_action,close_current
+    mouse_middle_click = context_all
+    mouse_right_click = context
+
+[urgency_low]
+    background = "#252422"
+    foreground = "#fffcf2"
+    timeout = 10
+    default_icon = dialog-information
+
+[urgency_normal]
+    background = "#252422"
+    foreground = "#fffcf2"
+    timeout = 10
+    override_pause_level = 30
+    # Icon for notifications with normal urgency
+    default_icon = dialog-information
+
+[urgency_critical]
+    background = "#eb5e28"
+    foreground = "#fffcf2"
+    frame_color = "#252422"
+    timeout = 0
+    override_pause_level = 60
+    # Icon for notifications with critical urgency
+    default_icon = dialog-warning
