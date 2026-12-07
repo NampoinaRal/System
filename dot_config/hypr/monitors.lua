@@ -6,7 +6,7 @@
 
 hl.monitor({
 	output = "eDP-1",
-	scale = 1.20,
+	disabled = true,
 })
 
 hl.monitor({
