@@ -52,3 +52,15 @@ hl.window_rule({
 	match = { class = "galculator" },
 	float = true,
 })
+
+hl.window_rule({
+	name = "keepassxc",
+	match = { class = ".*keepassxc.*" },
+	float = true,
+})
+
+hl.window_rule({
+	name = "Bluetooth",
+	match = { class = "blueman-manager" },
+	float = true,
+})
